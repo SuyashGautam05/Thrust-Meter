@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thrust Meter Desktop App</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/header.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Left Navigation Panel -->
+        <nav class="nav-panel">
+            <div class="nav-header">
+                <div class="logo-container">
+                    <img src="assets/icons/logo.svg" alt="App Logo" class="logo">
+                    <span class="app-name">Thrust Meter</span>
+                </div>
+            </div>
+
+            <ul class="nav-list">
+                <li class="nav-item active" data-page="home">
+                    <a href="#" class="nav-link">
+                        <img src="assets/icons/home.svg" alt="Home" class="nav-icon">
+                        <span>Home</span>
+                    </a>
+                </li>
+                <li class="nav-item" data-page="dashboard">
+                    <a href="#" class="nav-link">
+                        <img src="assets/icons/dashboard.svg" alt="Dashboard" class="nav-icon">
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li class="nav-item" data-page="graph">
+                    <a href="#" class="nav-link">
+                        <img src="assets/icons/graph.svg" alt="Graph" class="nav-icon">
+                        <span>Graph</span>
+                    </a>
+                </li>
+                <!-- <li class="nav-item" data-page="settings">
+          <a href="#" class="nav-link">
+            <img src="assets/icons/settings.svg" alt="Settings" class="nav-icon">
+            <span>Settings</span>
+          </a>
+        </li> -->
+            </ul>
+
+            <!-- <div class="nav-footer">
+                <div class="user-profile">
+                    <img src="assets/icons/user.svg" alt="User" class="user-icon">
+                    <div class="user-info">
+                        <div class="user-name">John Doe</div>
+                        <div class="user-role">Administrator</div>
+                    </div>
+                </div>
+            </div> -->
+        </nav>
+
+        <!-- Main Content Area -->
+        <div class="main-content">
+            <!-- Header -->
+            <header class="app-header">
+                <div class="header-left">
+                    <h1 id="page-title">Home</h1>
+                </div>
+                <div class="header-right">
+                    <div class="search-bar">
+                        <!-- <input type="text" placeholder="Search..."> -->
+                        <!-- <button class="search-btn">
+              <img src="assets/icons/search.svg" alt="Search">
+            </button> -->
+                    </div>
+                    <div class="header-actions">
+                        <!-- <button class="action-btn">
+              <img src="assets/icons/notifications.svg" alt="Notifications">
+            </button>
+            <button class="action-btn">
+              <img src="assets/icons/help.svg" alt="Help">
+            </button> -->
+                    </div>
+                </div>
+            </header>
+
+            <!-- Page Content -->
+            <div id="page-content" class="page-content">
+                <!-- Content will be loaded here dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/navigation.js"></script>
+    <script src="js/renderer.js"></script>
+</body>
+
+</html>
